@@ -1,0 +1,25 @@
+{
+  "hash": {
+    "crop": 0,
+    "different": 1,
+    "jpeg": 20,
+    "label_only": 20,
+    "resize": 20,
+    "same_template": 0,
+    "variant": 20,
+    "true_flags": 40,
+    "false_flags": 41
+  },
+  "aligned": {
+    "crop": 20,
+    "different": 0,
+    "jpeg": 20,
+    "label_only": 0,
+    "resize": 20,
+    "same_template": 0,
+    "variant": 0,
+    "true_flags": 60,
+    "false_flags": 0
+  },
+  "extra_reviews": 60
+}
