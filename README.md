@@ -6,6 +6,10 @@
 
 [Reported WooCommerce import problem](https://github.com/woocommerce/woocommerce/issues/24527) · [Mobile view](docs/variant.png) · [Measured synthetic checks](results.json)
 
+## Live browser demo
+
+[Open Catalog Lens](https://haseeb0033.github.io/catalog-lens/?v=2ba206e). The original Python SIFT/RANSAC + pixel-change pipeline runs client-side using pinned Pyodide 0.28.3, with no cloud image upload. The five-photo synthetic batch was independently verified in a live browser (10 comparisons, 2 likely copies, 2 variant checks, 6 no matches). Browser OpenCV differs from desktop. Local image input is available but browser upload handling has not yet been independently exercised. First load downloads Python/OpenCV and may take time on slower phones.
+
 ## Try the demo
 
 Use Python 3.12 and a browser. From the project directory run these commands on Linux or macOS. On Windows activate the environment with `.venv\Scripts\activate`.
